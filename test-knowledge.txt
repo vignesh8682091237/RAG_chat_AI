@@ -1,0 +1,5 @@
+The Antigravity AI project is a specialized coding assistant built by the Google DeepMind team. 
+It uses advanced agentic coding techniques to help developers build and debug software.
+One of its key features is the ability to use tools like file system access, terminal execution, and web searching to solve complex problems.
+The project's goal is to redefine how developers interact with AI agents in their daily workflow.
+This chatbot you are using now is a demonstration of a React-based RAG application.
